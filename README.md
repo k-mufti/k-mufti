@@ -8,7 +8,6 @@
 - Check out my portfolio: [KareemMuftee.com](https://kareemmuftee.com)
 - Check out my website x2: [kmufti.com](https://kmufti.com)
 - Check out my website x3: [Vitalis](https://kareemmuftee.com/vitalis)
-  
 <div align="center">
   <h3>Tech Stack</h3>
 
